@@ -25,7 +25,7 @@ window.PRODUTOS = [
     descricao: "",
     preco: null,
     categoria: "roupas",
-    imagem: "images/products/roupas-vestido-croche.jpg",
+    imagem: "images/products/roupas-vestidos-croche.jpg",
     destaque: true
   },
   {
