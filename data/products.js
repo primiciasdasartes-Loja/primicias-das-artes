@@ -39,11 +39,11 @@ window.PRODUTOS = [
   },
   {
     id: "sousplat-croche-rosa",
-    nome: "Descanso de Crochê Rosa",
+    nome: "Sousplat Crochê Rosa",
     descricao: "",
     preco: null,
     categoria: "sousplats",
-    imagem: "images/products/descanso de croche rosa com amor.png",
+    imagem: "images/products/Descanso de Crochê Rosa com Amor.png",
     destaque: true
   },
   {
