@@ -43,7 +43,7 @@ window.PRODUTOS = [
     descricao: "",
     preco: null,
     categoria: "sousplats",
-    imagem: "images/products/sousplat-croche-rosa.jpg",
+    imagem: "images/products/descanso de croche rosa com amor.png",
     destaque: true
   },
   {
